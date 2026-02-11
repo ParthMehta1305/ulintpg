@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chennai Super Kings (CSK) Unlisted Shares | IPO360</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns/dist/chartjs-adapter-date-fns.bundle.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Manrope', 'sans-serif'] },
+                    colors: {
+                        brand: { DEFAULT: '#2563EB', 50: '#eff6ff', 100: '#dbeafe', 600: '#1d4ed8' },
+                        slate: { 850: '#1e293b' }
+                    },
+                    fontSize: {
+                        'xxs': '0.65rem',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #F8FAFC; padding-bottom: 80px; } /* Padding for bottom bar */
+        .sticky-nav { position: sticky; top: 0; z-index: 50; backdrop-filter: blur(10px); background-color: rgba(255, 255, 255, 0.95); }
+        .hide-scroll::-webkit-scrollbar { display: none; }
+        .hide-scroll { -ms-overflow-style: none; scrollbar-width: none; }
+        .fade-in { animation: fadeIn 0.4s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+<body class="text-slate-900 font-sans antialiased">
+
+    <nav class="sticky-nav border-b border-slate-200 shadow-sm">
+        <div class="max-w-[1280px] mx-auto px-4 md:px-8 h-14 md:h-16 flex items-center justify-between gap-4">
+            <a href="https://www.ipo360.in" class="flex-shrink-0">
+                <img src="https://www.ipo360.in/assets/user/img/logo.png" alt="IPO360" class="h-6 md:h-8 w-auto">
+            </a>
+            <div class="hidden md:flex flex-grow items-center justify-between ml-8">
+                <div class="relative w-full max-w-sm">
+                    <i class="fas fa-search absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                    <input type="text" placeholder="Search unlisted shares..." class="w-full bg-slate-50 border border-slate-200 text-slate-700 text-xs rounded-full py-2 pl-9 pr-4 focus:outline-none focus:ring-2 focus:ring-brand transition-all font-semibold">
+                </div>
+                <div class="flex items-center gap-6 text-xs font-bold text-slate-600 uppercase tracking-wide">
+                    <a href="#" class="hover:text-brand transition-colors">IPO</a>
+                    <a href="#" class="text-brand">Pre-IPO</a>
+                    <a href="#" class="hover:text-brand transition-colors">Tools</a>
+                    <a href="#" class="px-4 py-2 bg-slate-900 text-white rounded-md hover:bg-slate-800 transition shadow-sm capitalize">Dashboard</a>
+                </div>
+            </div>
+            <div class="flex items-center gap-4 md:hidden text-slate-600">
+                <button><i class="fas fa-search text-lg"></i></button>
+                <a href="#" class="text-xs font-bold text-brand bg-blue-50 px-3 py-1.5 rounded-lg">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="max-w-[1280px] mx-auto px-4 md:px-8 py-4 md:py-6 space-y-4 md:space-y-6">
+
+        <nav class="flex text-[10px] md:text-xs font-bold text-slate-400 uppercase tracking-wide overflow-x-auto whitespace-nowrap hide-scroll">
+            <a href="#" class="hover:text-brand">Home</a>
+            <span class="mx-2">/</span>
+            <a href="#" class="hover:text-brand">Unlisted Shares</a>
+            <span class="mx-2">/</span>
+            <span class="text-slate-600">Chennai Super Kings</span>
+        </nav>
+
+        <header class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 md:p-6 relative overflow-hidden">
+            <div class="flex flex-row gap-3 md:gap-6 items-center md:items-start">
+                <div class="w-16 h-16 md:w-24 md:h-24 rounded-xl border border-slate-100 bg-white flex items-center justify-center p-1 md:p-2 shadow-inner flex-shrink-0">
+                    <img src="https://www.ipo360.in/files/unlisted_companies/1HUUDZJ69WcjmPAsyQv4DA6YzQrpdobehj1VeuLP.png" alt="CSK" class="w-full h-full object-contain">
+                </div>
+                <div class="flex-grow min-w-0">
+                    <div class="flex flex-col md:flex-row justify-between items-start">
+                        <div>
+                            <div class="flex items-center gap-2 mb-1">
+                                <h1 class="text-lg md:text-3xl font-black text-slate-900 leading-tight truncate">Chennai Super Kings</h1>
+                                <span class="md:hidden flex items-center gap-1 px-1.5 py-0.5 rounded text-[9px] font-bold bg-green-50 text-green-700 border border-green-100 uppercase tracking-wide">Active</span>
+                            </div>
+                            <p class="hidden md:block text-xs text-slate-500 font-medium mb-2">Chennai Super Kings Cricket Limited</p>
+                            <div class="flex flex-wrap items-center gap-1.5 md:gap-2">
+                                <span class="bg-slate-100 text-slate-600 px-2 py-0.5 rounded text-[10px] md:text-xs font-bold uppercase border border-slate-200">INE852S01026</span>
+                                <span class="bg-blue-50 text-brand px-2 py-0.5 rounded text-[10px] md:text-xs font-bold border border-blue-100">M.Cap: ₹8,537Cr</span>
+                                <span class="bg-purple-50 text-purple-700 px-2 py-0.5 rounded text-[10px] md:text-xs font-bold border border-purple-100">FV: ₹0.10</span>
+                                <span class="hidden md:flex items-center gap-1 px-2 py-0.5 rounded text-xs font-bold bg-green-50 text-green-700 border border-green-100">Active</span>
+                            </div>
+                        </div>
+                        <div class="hidden md:block text-right">
+                            <p class="text-[10px] font-bold text-slate-400 uppercase tracking-wide mb-1">Current Price</p>
+                            <div class="flex items-center gap-2 justify-end">
+                                <span class="text-4xl font-black text-slate-900">₹270</span>
+                                <span class="text-xs font-bold text-green-600 bg-green-50 px-2 py-1 rounded">+14%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="md:hidden mt-4 pt-3 border-t border-slate-50 flex justify-between items-center">
+                 <div>
+                    <p class="text-[10px] font-bold text-slate-400 uppercase tracking-wide">Current Price</p>
+                    <div class="flex items-center gap-2">
+                        <span class="text-2xl font-black text-slate-900">₹270</span>
+                        <span class="text-[10px] font-bold text-green-600 bg-green-50 px-1.5 py-0.5 rounded">+14%</span>
+                    </div>
+                 </div>
+                 <div class="text-right">
+                     <p class="text-[10px] font-bold text-slate-400 uppercase tracking-wide">Min Lot</p>
+                     <p class="text-sm font-bold text-slate-900">200 Qty</p>
+                 </div>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 md:gap-8">
+            
+            <div class="lg:col-span-2 space-y-6 md:space-y-8">
+                
+                <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 md:p-6">
+                    <div class="flex flex-col gap-4 mb-4">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <p class="text-[10px] font-bold text-slate-400 uppercase mb-1">Price Performance</p>
+                                <h2 id="chartPrice" class="text-2xl md:text-3xl font-black text-slate-900">₹270.00</h2>
+                            </div>
+                            <div class="flex bg-slate-100 p-1 rounded-lg">
+                                <button onclick="updateChart('1M')" class="time-btn px-3 py-1 text-[10px] font-bold rounded text-slate-500 hover:text-slate-900" data-range="1M">1M</button>
+                                <button onclick="updateChart('6M')" class="time-btn px-3 py-1 text-[10px] font-bold rounded text-slate-500 hover:text-slate-900" data-range="6M">6M</button>
+                                <button onclick="updateChart('1Y')" class="time-btn px-3 py-1 text-[10px] font-bold rounded bg-white text-brand shadow-sm" data-range="1Y">1Y</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative h-64 w-full cursor-crosshair"><canvas id="mainChart"></canvas></div>
+                </section>
+
+                <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 md:p-6">
+                    <h2 class="text-sm font-bold text-slate-900 border-l-4 border-brand pl-3 mb-5">Key Fundamentals</h2>
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
+                        <div class="p-3 rounded-xl border border-green-100 bg-green-50/50 flex flex-col justify-center text-center"><span class="text-[10px] font-bold text-green-700/70 uppercase tracking-wide mb-0.5">PAT</span><p class="text-sm md:text-base font-black text-green-900">₹229 Cr</p></div>
+                        <div class="p-3 rounded-xl border border-green-100 bg-green-50/50 flex flex-col justify-center text-center"><span class="text-[10px] font-bold text-green-700/70 uppercase tracking-wide mb-0.5">EBITDA</span><p class="text-sm md:text-base font-black text-green-900">₹250 Cr</p></div>
+                        <div class="p-3 rounded-xl border border-blue-100 bg-blue-50/50 flex flex-col justify-center text-center"><span class="text-[10px] font-bold text-blue-700/70 uppercase tracking-wide mb-0.5">ROE</span><p class="text-sm md:text-base font-black text-blue-900">15.5%</p></div>
+                        <div class="p-3 rounded-xl border border-blue-100 bg-blue-50/50 flex flex-col justify-center text-center"><span class="text-[10px] font-bold text-blue-700/70 uppercase tracking-wide mb-0.5">ROCE</span><p class="text-sm md:text-base font-black text-blue-900">18.2%</p></div>
+                        <div class="p-3 rounded-xl border border-purple-100 bg-purple-50/50 flex flex-col justify-center text-center"><span class="text-[10px] font-bold text-purple-700/70 uppercase tracking-wide mb-0.5">EPS</span><p class="text-sm md:text-base font-black text-purple-900">₹7.43</p></div>
+                        <div class="p-3 rounded-xl border border-slate-200 bg-slate-50 flex flex-col justify-center text-center"><span class="text-[10px] font-bold text-slate-500 uppercase tracking-wide mb-0.5">Debt/Eq</span><p class="text-sm md:text-base font-black text-slate-800">0.05</p></div>
+                    </div>
+                </section>
+
+                <section class="bg-white rounded-2xl p-5 md:p-6 shadow-sm border border-slate-200">
+                    <h2 class="text-sm font-bold text-slate-900 mb-3 border-l-4 border-brand pl-3">Business Overview</h2>
+                    <p class="text-xs md:text-sm text-slate-600 leading-relaxed text-justify"><strong class="text-slate-900">Chennai Super Kings Cricket Limited (CSKCL)</strong> owns and operates the Chennai Super Kings franchise in the Indian Premier League (IPL). One of the most successful teams in IPL history, CSK has won 5 titles and reached the playoffs 12 times. The company generates revenue primarily through media rights, sponsorship income, and gate receipts.</p>
+                </section>
+
+                <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 md:p-6">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 gap-4">
+                        <h2 class="text-sm font-bold text-slate-900 border-l-4 border-brand pl-3">Financial Performance</h2>
+                        <div class="bg-slate-100 p-1 rounded-lg flex">
+                            <button onclick="toggleView('chart')" id="btn-chart" class="px-3 py-1 text-[10px] font-bold rounded bg-white text-brand shadow-sm">Chart</button>
+                            <button onclick="toggleView('table')" id="btn-table" class="px-3 py-1 text-[10px] font-bold rounded text-slate-500 hover:text-slate-900">Table</button>
+                        </div>
+                    </div>
+
+                    <div id="financial-chart-view" class="h-60 w-full mb-4">
+                        <canvas id="financialChart"></canvas>
+                    </div>
+
+                    <div id="financial-table-view" class="hidden">
+                        <div class="flex border-b border-slate-200 mb-4 overflow-x-auto hide-scroll">
+                            <button onclick="switchTableTab('pl')" id="tab-pl" class="px-4 py-2 text-xs font-bold text-brand border-b-2 border-brand transition whitespace-nowrap">Profit & Loss</button>
+                            <button onclick="switchTableTab('bs')" id="tab-bs" class="px-4 py-2 text-xs font-bold text-slate-500 hover:text-brand transition border-b-2 border-transparent whitespace-nowrap">Balance Sheet</button>
+                            <button onclick="switchTableTab('cf')" id="tab-cf" class="px-4 py-2 text-xs font-bold text-slate-500 hover:text-brand transition border-b-2 border-transparent whitespace-nowrap">Cash Flow</button>
+                        </div>
+                        <div id="table-pl" class="overflow-x-auto">
+                            <table class="w-full text-xs text-left">
+                                <thead class="bg-slate-50 text-slate-500 font-bold uppercase border-b border-slate-200"><tr><th class="py-2 px-3">Metric (₹ Cr)</th><th class="py-2 px-3 text-right">2023</th><th class="py-2 px-3 text-right">2024</th><th class="py-2 px-3 text-right text-brand">2025</th></tr></thead>
+                                <tbody class="divide-y divide-slate-100">
+                                    <tr><td class="py-2 px-3 font-medium">Revenue</td><td class="py-2 px-3 text-right">292</td><td class="py-2 px-3 text-right">676</td><td class="py-2 px-3 text-right font-bold">850</td></tr>
+                                    <tr><td class="py-2 px-3 font-medium">Net Profit</td><td class="py-2 px-3 text-right">52</td><td class="py-2 px-3 text-right">229</td><td class="py-2 px-3 text-right font-bold text-green-600">300</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div id="table-bs" class="hidden overflow-x-auto"><p class="text-xs text-slate-400 p-4">Balance Sheet Data...</p></div>
+                        <div id="table-cf" class="hidden overflow-x-auto"><p class="text-xs text-slate-400 p-4">Cash Flow Data...</p></div>
+                    </div>
+                </section>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 h-full">
+                        <h2 class="text-sm font-bold text-primary mb-5 border-l-4 border-brand pl-3">Shareholding</h2>
+                        <div class="flex items-center justify-center mb-6"><div class="w-40 h-40"><canvas id="sharePie"></canvas></div></div>
+                        <div class="space-y-3 text-xs">
+                            <div class="flex justify-between items-center p-2 rounded bg-slate-50 border border-slate-100"><span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-brand"></span> India Cements</span> <span class="font-bold text-slate-900">28.50%</span></div>
+                            <div class="flex justify-between items-center p-2 rounded bg-slate-50 border border-slate-100"><span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-blue-400"></span> EWS Finance</span> <span class="font-bold text-slate-900">47.08%</span></div>
+                            <div class="flex justify-between items-center p-2 rounded bg-slate-50 border border-slate-100"><span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span> Others</span> <span class="font-bold text-slate-900">24.42%</span></div>
+                        </div>
+                    </div>
+                     <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                        <h2 class="text-sm font-bold text-primary mb-5 border-l-4 border-brand pl-3">Management</h2>
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-xl border border-slate-100 group hover:border-brand transition"><div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-brand font-bold border border-slate-200 text-xs">KV</div><div><p class="text-sm font-bold text-slate-900">K.S. Viswanathan</p><p class="text-[10px] text-slate-500 font-bold uppercase">MD & CEO</p></div></div>
+                            <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-xl border border-slate-100 group hover:border-brand transition"><div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-brand font-bold border border-slate-200 text-xs">NS</div><div><p class="text-sm font-bold text-slate-900">N. Srinivasan</p><p class="text-[10px] text-slate-500 font-bold uppercase">Chairman</p></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 md:p-6">
+                    <h2 class="text-sm font-bold text-slate-900 border-l-4 border-brand pl-3 mb-6">Recent News</h2>
+                    <div class="space-y-4">
+                        <a href="#" class="block group">
+                            <h4 class="text-xs md:text-sm font-bold text-slate-900 group-hover:text-brand transition mb-1 leading-snug">CSK valuation soars to $1.5 Billion ahead of IPL 2026</h4>
+                            <p class="text-[10px] text-slate-400">10 Feb 2026 • Economic Times</p>
+                        </a>
+                        <div class="h-px bg-slate-100 w-full"></div>
+                        <a href="#" class="block group">
+                            <h4 class="text-xs md:text-sm font-bold text-slate-900 group-hover:text-brand transition mb-1 leading-snug">Chennai Super Kings reports highest ever gate revenue</h4>
+                            <p class="text-[10px] text-slate-400">02 Feb 2026 • MoneyControl</p>
+                        </a>
+                    </div>
+                </section>
+
+                <section class="bg-white rounded-2xl p-5 md:p-6 shadow-sm border border-slate-200">
+                    <h2 class="text-sm font-bold text-slate-900 mb-5 border-l-4 border-brand pl-3">Frequently Asked Questions</h2>
+                    <div class="space-y-3">
+                        <details class="group border border-slate-100 rounded-xl bg-slate-50/50 p-3 cursor-pointer"><summary class="flex justify-between items-center text-xs md:text-sm font-bold text-slate-800 list-none"><span>What is the lock-in period?</span><span class="transition-transform group-open:rotate-180 text-brand"><i class="fas fa-chevron-down"></i></span></summary><p class="text-xs text-slate-500 mt-2 leading-relaxed">6 months after listing for Pre-IPO investors.</p></details>
+                        <details class="group border border-slate-100 rounded-xl bg-slate-50/50 p-3 cursor-pointer"><summary class="flex justify-between items-center text-xs md:text-sm font-bold text-slate-800 list-none"><span>Is the transfer safe?</span><span class="transition-transform group-open:rotate-180 text-brand"><i class="fas fa-chevron-down"></i></span></summary><p class="text-xs text-slate-500 mt-2 leading-relaxed">Yes, 100% digital transfer to your CDSL/NSDL Demat account.</p></details>
+                    </div>
+                </section>
+            </div>
+
+            <div class="hidden lg:block lg:col-span-1">
+                <div class="sticky top-24">
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-lg p-6 relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-full h-1 bg-brand"></div>
+                        <div class="text-center mb-6">
+                            <h3 class="text-lg font-black text-slate-900">Invest in CSK</h3>
+                            <p class="text-xs font-bold text-slate-400 uppercase tracking-wide mt-1">Direct Demat Transfer</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-xl border border-blue-100 mb-6 text-center"><p class="text-[10px] font-bold text-slate-500 uppercase mb-1">Current Rate</p><p class="text-3xl font-black text-brand">₹270</p></div>
+                        <div class="space-y-4 mb-6">
+                            <div class="flex justify-between text-sm"><span class="text-slate-500 font-medium">Min Quantity</span><span class="font-bold text-slate-900">200 Shares</span></div>
+                            <div class="flex justify-between text-sm"><span class="text-slate-500 font-medium">Total Amount</span><span class="font-bold text-slate-900">₹54,000</span></div>
+                        </div>
+                        <a href="https://wa.me/919137440523" target="_blank" class="block w-full py-3.5 bg-blue-50 text-brand border border-blue-100 rounded-xl font-bold text-sm hover:bg-brand hover:text-white transition-all text-center shadow-sm"><i class="fab fa-whatsapp text-lg mr-2"></i> Chat to Buy</a>
+                        <div class="mt-4 text-center"><p class="text-[10px] text-slate-400 font-medium flex items-center justify-center gap-1"><i class="fas fa-shield-alt text-green-500"></i> 100% Safe & Secure</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="fixed bottom-0 left-0 w-full bg-white border-t border-slate-200 p-0 z-50 flex md:hidden h-16 shadow-[0_-4px_10px_rgba(0,0,0,0.05)]">
+        <div class="w-[45%] flex flex-col justify-center px-5 border-r border-slate-100 bg-white">
+            <p class="text-[9px] font-bold text-slate-400 uppercase">Current Price</p>
+            <div class="flex items-center gap-2"><p class="text-lg font-black text-slate-900">₹270</p><span class="text-[9px] font-bold text-green-600 bg-green-50 px-1 rounded">+14%</span></div>
+        </div>
+        <a href="https://wa.me/919137440523" target="_blank" class="w-[55%] bg-brand text-white font-bold text-sm flex items-center justify-center gap-2 active:bg-blue-700 transition-colors">Invest Now <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+    <script>
+        // --- CHARTS ---
+        const ctxP = document.getElementById('mainChart').getContext('2d');
+        const gradient = ctxP.createLinearGradient(0, 0, 0, 400); gradient.addColorStop(0, 'rgba(37, 99, 235, 0.2)'); gradient.addColorStop(1, 'rgba(37, 99, 235, 0.0)');
+        new Chart(ctxP, { type: 'line', data: { labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], datasets: [{ label: 'Price', data: [180, 185, 190, 195, 200, 210, 215, 220, 230, 245, 260, 270], borderColor: '#2563EB', backgroundColor: gradient, borderWidth: 2, pointRadius: 0, pointHoverRadius: 6, fill: true, tension: 0.1 }] }, options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { grid: { display: false }, ticks: { font: { size: 10, family: 'Manrope' }, color: '#94a3b8' } }, y: { position: 'right', grid: { borderDash: [4, 4], color: '#f1f5f9' }, ticks: { font: { size: 10, family: 'Manrope' }, color: '#94a3b8', callback: v => '₹' + v } } } } });
+
+        const ctxS = document.getElementById('sharePie').getContext('2d');
+        new Chart(ctxS, { type: 'doughnut', data: { labels: ['India Cements', 'EWS', 'Others'], datasets: [{ data: [28.5, 47.08, 24.42], backgroundColor: ['#2563EB', '#60a5fa', '#cbd5e1'], borderWidth: 0 }] }, options: { responsive: true, maintainAspectRatio: false, cutout: '70%', plugins: { legend: { display: false } } } });
+
+        const ctxF = document.getElementById('financialChart').getContext('2d');
+        new Chart(ctxF, { type: 'bar', data: { labels: ['2023', '2024', '2025'], datasets: [{ label: 'Revenue', data: [292, 676, 850], backgroundColor: '#dbeafe', borderRadius: 4 }, { label: 'Profit', data: [52, 229, 300], backgroundColor: '#2563EB', borderRadius: 4 }] }, options: { responsive: true, maintainAspectRatio: false, scales: { x: { grid: { display: false } }, y: { display: false } } } });
+
+        // --- FUNCTIONS ---
+        function toggleFinancialView(view) {
+            if(view === 'chart') { document.getElementById('financial-chart-view').classList.remove('hidden'); document.getElementById('financial-table-view').classList.add('hidden'); document.getElementById('btn-view-chart').classList.add('bg-white','text-brand','shadow-sm'); document.getElementById('btn-view-table').classList.remove('bg-white','text-brand','shadow-sm'); }
+            else { document.getElementById('financial-chart-view').classList.add('hidden'); document.getElementById('financial-table-view').classList.remove('hidden'); document.getElementById('btn-view-table').classList.add('bg-white','text-brand','shadow-sm'); document.getElementById('btn-view-chart').classList.remove('bg-white','text-brand','shadow-sm'); }
+        }
+        function switchTableTab(tab) {
+            ['pl', 'bs', 'cf'].forEach(t => { document.getElementById('table-'+t).classList.add('hidden'); document.getElementById('tab-'+t).classList.remove('text-brand', 'border-brand'); document.getElementById('tab-'+t).classList.add('text-slate-500', 'border-transparent'); });
+            document.getElementById('table-'+tab).classList.remove('hidden'); document.getElementById('tab-'+tab).classList.add('text-brand', 'border-brand'); document.getElementById('tab-'+tab).classList.remove('text-slate-500', 'border-transparent');
+        }
+        function updateChart(r) { document.querySelectorAll('.time-btn').forEach(b => { b.className = "time-btn px-3 py-1 text-[10px] font-bold rounded text-slate-500 hover:text-slate-900 transition-all"; if(b.dataset.range === r) b.className = "time-btn px-3 py-1 text-[10px] font-bold rounded bg-white text-brand shadow-sm transition-all"; }); }
+    </script>
+</body>
+</html>
